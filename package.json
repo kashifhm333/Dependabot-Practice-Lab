@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/kashifhm333/Dependabot-Practice-Lab#readme",
   "dependencies": {
-    "lodash": "4.17.20"
+    "lodash": "4.18.1"
   }
 }
